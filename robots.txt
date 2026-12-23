@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sayurachma.github.io/brainykids/sitemap.xml
